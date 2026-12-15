@@ -328,9 +328,6 @@ Tenjin supports the ability to integrate with the Impression Level Ad Revenue (I
 - CloudX
 
 
-> [!WARNING]
-> ILRD is a paid feature, so please contact your Tenjin account manager to discuss the price at first before sending ILRD events.
-
 #### CloudX ILRD Integration
 
 ```javascript
