@@ -21,7 +21,7 @@ const TenjinModule = isTurboModuleEnabled
 // Reported to Tenjin as plugin_version. Kept in sync with package.json by
 // release-please; do not edit by hand.
 // x-release-please-start-version
-const PLUGIN_VERSION = '1.9.0';
+const PLUGIN_VERSION = '1.9.1';
 // x-release-please-end
 
 // Tenjin methods are no-ops until initialize() has created the native instance.
